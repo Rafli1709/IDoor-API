@@ -129,7 +129,7 @@ php artisan migrate
 3. *(Optional)* add sample data: one admin, one user plus ten extra users, and some devices with shared access.
 
 ```bash
-php artisan db:seed --class=DataSeeder
+php artisan db:seed
 ```
 
 The seeder encrypts the device keys with Python, so step 1's Python must work before you run it. The sample accounts and their password are in `database/seeders/DataSeeder.php`.
